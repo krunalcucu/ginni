@@ -1,2 +1,2 @@
 # ginni
-my d
+my daughter
